@@ -1,2 +1,67 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>審査・操作確認 | FastPlayer</title><link rel="stylesheet" href="../assets/site.css"></head><body><main class="wrap article"><a href="../">FastPlayerへ戻る</a><h1>審査・操作確認</h1><p>通常の動画再生は無料でサインイン不要です。新規暗号化・カット保存の確認は「FastPlayer → 無料体験・Pro・購入の復元…」から30日体験を取得して開始します。既存の保護動画の再生と暗号化解除は体験終了後も無料です。</p><h2>確認用のサンプル</h2><p>FastPlayer用に作成した20秒のH.264/AAC動画です。実写・個人情報・第三者の動画は含みません。再生、暗号化、カット、暗号化解除の確認に利用できます。</p><p><a class="button" href="FastPlayer-sample.mp4" download>確認用MP4を保存</a></p><video controls preload="metadata" style="max-width:100%" src="FastPlayer-sample.mp4"></video><h2>動画保護を確認する</h2><ol><li>「動画保護 → Googleにサインイン…」からGoogleの認証画面へ進み、Driveのアプリ専用データへのアクセスを許可します。Apple審査用の認証情報はApp Store Connectの非公開欄で確認してください。</li><li>「動画保護 → ファイルを暗号化…」で保存したサンプルを選びます。原本は残ります。</li><li>完成した .fpv を「ファイル → 開く…」またはドロップで開き、再生、シーク、速度変更、シークバーのプレビューを確認します。</li><li>「動画保護 → 開いている保護動画をカット…」で開始・終了を指定し、残す区間と削る区間を確認します。高速カットでは境界がキーフレームへ調整されます。保存すると元動画は「（編集前）」として残り、新しい動画が元の名前になります。</li><li>「ファイルの暗号化を戻す…」で通常動画へ戻せます。複数ファイル、フォルダ単位でも操作できます。</li><li>Googleからサインアウトすると、保護動画は再生できなくなります。別アカウントでも元の鍵は取得できません。</li></ol><p>Google認証と鍵取得にはインターネット接続が必要です。通常のDriveファイルを読む権限は要求せず、動画本体をGoogleや提供者へ送信しません。</p><p>このページは操作確認用資料です。App Storeへの審査提出・承認・一般公開が完了したことを示すものではありません。</p><p><a href="../privacy/">プライバシーポリシー</a> · <a href="../terms/">利用規約</a> · <a href="../#support">サポート</a></p></main></body></html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4Kサンプルと操作確認 | FastPlayer</title>
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#142d3a;border-radius:14px}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.article h1{font-size:clamp(28px,5vw,38px)}
+.article section{scroll-margin-top:16px}
+.article ol{padding-left:1.5em}
+.article .actions{align-items:center}
+.actions small{color:var(--muted)}
+kbd{border:1px solid var(--line);background:white;border-radius:5px;padding:2px 6px;white-space:nowrap}
+summary{cursor:pointer;font-weight:650;color:var(--green)}
+</style>
+</head>
+<body>
+<main class="wrap article">
+<div class="intro"><a class="brand" href="../"><img src="../assets/fastplayer-logo.png" width="40" height="40" alt="">FastPlayer</a><a href="#english" lang="en">English instructions ↓</a></div>
+<section id="zoom">
+<h1>4Kでズーム補正を比べる</h1>
+<p>ゴンドラが画面中央に来る<strong>8秒付近</strong>で、車体の「ALPINE」の下にある小さな文字と、右側の細い斜線に注目してください。</p>
+<video class="video" controls playsinline preload="none" poster="alpine.jpg" width="3840" height="2160" src="FastPlayer-4K.mp4" aria-label="雪山を背景に赤いゴンドラが移動する4K原画。音声は小さな合成音のみ。"></video>
+<div class="actions"><a class="button" href="FastPlayer-4K.mp4" download>4K MP4を保存 / Download 4K</a><small>3840 × 2160 · 30 fps · SDR · 16秒 · 14.1 MB</small></div>
+<p>ブラウザでは元の映像を確認できます。再生中の部分AIズームを試すには、保存したMP4をMacのFastPlayerで保護動画（FPV）に変換してください。<a href="#basic">通常再生・カット用の1080p動画もあります。</a></p>
+<h2>FastPlayerで試す手順</h2>
+<ol>
+<li>「FastPlayer → 無料体験・Pro・購入の復元…」で30日間の無料体験を開始するか、Proを利用します。無料体験の終了時に自動請求はありません。</li>
+<li>「動画保護 → Googleにサインイン…」でGoogle Driveのアプリ専用データへのアクセスを許可します。審査用の認証情報はApp Store Connectの非公開欄にあります。</li>
+<li>「動画保護 → ファイルを暗号化…」で <code>FastPlayer-4K.mp4</code> を選びます。元のMP4は残ります。作成した <strong>.fpv</strong> を「ファイル → 開く…」で開きます。</li>
+<li>「映像 → FPVのズーム補間方式 → AI超解像優先」を選びます。再生中にゴンドラを中心にピンチ、または⌘を押しながらスクロールし、等倍を超えて拡大します。同じメニューで「Lanczos固定」に切り替えられます。「映像 → 高画質ズーム補間」の括弧内に直近の処理方式が出ます。</li>
+<li>8秒付近で <kbd>⌘⇧Z</kbd> を押すと一時停止します。同じフレームの同じ位置で「オフとLanczos」や、対応環境では「LanczosとAI」を選び、境界を動かして比べます。比較を閉じたら再生を再開します。</li>
+</ol>
+<aside class="notice"><p>AI超解像にはmacOS 26以降と対応するMac・動画が必要です。高画質ズーム補間が使える動画でAIが利用できない場合や処理が間に合わない場合はLanczosを使います。一部のHDR形式は通常ズームのみ対応します。</p></aside>
+</section>
+<section id="english" lang="en">
+<h2>Test AI zoom on a protected 4K video</h2>
+<p><a href="FastPlayer-4K.mp4" download>Download the 4K sample (14.1 MB)</a>. The browser shows the original clip. To test live AI zoom, create and play a protected copy in FastPlayer.</p>
+<ol>
+<li>Use Pro or start the free 30-day trial in the FastPlayer menu. The trial does not renew automatically.</li>
+<li>Choose Video Protection (動画保護) → Googleにサインイン… and grant access to the app data folder in Google Drive. Review credentials are in the private App Review Information section.</li>
+<li>Choose 動画保護 → ファイルを暗号化… and select the 4K MP4. Open the resulting <strong>.fpv</strong> in FastPlayer. The original MP4 stays on your Mac.</li>
+<li>Choose 映像 → FPVのズーム補間方式 → AI超解像優先. Pinch or Command-scroll past native size as the clip plays. Switch to Lanczos固定 in the same menu. The label beside 高画質ズーム補間 shows the most recent processing method.</li>
+<li>At about 8 seconds, press <kbd>Command-Shift-Z</kbd> to pause and compare the same frame. Look at the small lettering under ALPINE and the diagonal lines on the red gondola.</li>
+</ol>
+<p>AI requires macOS 26 or later and compatible hardware and video. Enhanced zoom falls back to Lanczos when AI is unavailable or cannot keep up. Some HDR formats support only standard zoom.</p>
+<p>Basic playback needs no sign-in. Playing or decrypting an existing FPV remains free and requires the original Google Account and internet access. The app stores keys in the private Drive app data folder. It does not upload the video to Google.</p>
+</section>
+<section id="basic">
+<h2>通常再生とカットの確認用サンプル</h2>
+<video class="video" controls playsinline preload="metadata" width="1920" height="1080" src="FastPlayer-sample.mp4" aria-label="山並みの1080p映像。音声は小さな合成音のみ。"></video>
+<div class="actions"><a class="button secondary" href="FastPlayer-sample.mp4" download>1080p MP4を保存 / Download HD</a><small>1920 × 1080 · 30 fps · 20秒 · 1.1 MB</small></div>
+<p>通常の動画再生は無料で、サインインは不要です。シーク、速度変更、シークバーのプレビューを確認できます。どちらのサンプルも自作の図形・文字と合成音を使用したH.264/AAC動画です。</p>
+<ol>
+<li>体験中またはProで上記の手順に沿ってMP4を暗号化し、作成したFPVを開きます。</li>
+<li>「動画保護 → 開いている保護動画をカット…」で残す区間と削る区間を確認します。高速カットでは境界がキーフレームに調整されます。保存すると元動画は「（編集前）」として残り、新しい動画が元の名前になります。</li>
+<li>「動画保護 → ファイルの暗号化を戻す…」から通常動画に戻せます。複数ファイルやフォルダ単位での操作もできます。</li>
+</ol>
+<p>作成済みのFPVの再生と暗号化解除は体験終了後も無料です。作成時のGoogleアカウントとインターネット接続が必要です。サインアウトすると再生できません。鍵はGoogle Driveの非公開アプリデータ領域で管理し、動画本体をGoogleや提供者に送信しません。</p>
+</section>
+<footer class="footer"><a href="../privacy/">プライバシーポリシー</a> · <a href="../terms/">利用規約</a> · <a href="../#support">サポート</a></footer>
+</main>
+</body>
+</html>

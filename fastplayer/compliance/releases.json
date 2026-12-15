@@ -2,6 +2,87 @@
   "repository": "estechfy/public",
   "releases": [
     {
+      "version": "v1.0.0-build.16",
+      "tag": "fastplayer-v1.0.0-build.16",
+      "name": "FastPlayer 1.0.0 build 16 – LGPL対応物",
+      "original_published_at": "2026-12-15T13:37:10Z",
+      "url": "https://github.com/estechfy/public/releases/tag/fastplayer-v1.0.0-build.16",
+      "assets": [
+        {
+          "name": "FastPlayer-relink.zip",
+          "size": 8030377,
+          "sha256": "63f21fd7b771b8f671fafc4b79837d913e61183ef5f0c79a36dd6744b71adf62",
+          "url": "https://github.com/estechfy/public/releases/download/fastplayer-v1.0.0-build.16/FastPlayer-relink.zip"
+        },
+        {
+          "name": "FFmpeg-compliance.zip",
+          "size": 19129972,
+          "sha256": "27a662c58c2e58bc8dde36f9b21bab7778614b38be65b74353e6a9c0b4c8cdfc",
+          "url": "https://github.com/estechfy/public/releases/download/fastplayer-v1.0.0-build.16/FFmpeg-compliance.zip"
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 176,
+          "sha256": "654f6a3cd2400c9d4c68d70128227e31ce101bb699c2b33aea928989e9be65a0",
+          "url": "https://github.com/estechfy/public/releases/download/fastplayer-v1.0.0-build.16/SHA256SUMS"
+        }
+      ]
+    },
+    {
+      "version": "v1.0.0-build.15",
+      "tag": "fastplayer-v1.0.0-build.15",
+      "name": "FastPlayer 1.0.0 build 15 – LGPL対応物",
+      "original_published_at": "2026-12-13T05:23:43Z",
+      "url": "https://github.com/estechfy/public/releases/tag/fastplayer-v1.0.0-build.15",
+      "assets": [
+        {
+          "name": "FastPlayer-relink.zip",
+          "size": 8035060,
+          "sha256": "12049dafdc2f25588d9e48c584a5373d3b4efee3c318e191aa54669be521922c",
+          "url": "https://github.com/estechfy/public/releases/download/fastplayer-v1.0.0-build.15/FastPlayer-relink.zip"
+        },
+        {
+          "name": "FFmpeg-compliance.zip",
+          "size": 19129972,
+          "sha256": "27a662c58c2e58bc8dde36f9b21bab7778614b38be65b74353e6a9c0b4c8cdfc",
+          "url": "https://github.com/estechfy/public/releases/download/fastplayer-v1.0.0-build.15/FFmpeg-compliance.zip"
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 176,
+          "sha256": "98306e85cb1d34a4eb41a980d464221cadb403f86f04584cecfa5eda3f7218b5",
+          "url": "https://github.com/estechfy/public/releases/download/fastplayer-v1.0.0-build.15/SHA256SUMS"
+        }
+      ]
+    },
+    {
+      "version": "v1.0.0-build.14",
+      "tag": "fastplayer-v1.0.0-build.14",
+      "name": "FastPlayer 1.0.0 build 14 – LGPL対応物",
+      "original_published_at": "2026-12-13T04:38:35Z",
+      "url": "https://github.com/estechfy/public/releases/tag/fastplayer-v1.0.0-build.14",
+      "assets": [
+        {
+          "name": "FastPlayer-relink.zip",
+          "size": 5670101,
+          "sha256": "a5f5885b4a6671da69d428ca53b549c54d74fda5e6dfb7797fc9fbad2ddcb688",
+          "url": "https://github.com/estechfy/public/releases/download/fastplayer-v1.0.0-build.14/FastPlayer-relink.zip"
+        },
+        {
+          "name": "FFmpeg-compliance.zip",
+          "size": 19129972,
+          "sha256": "27a662c58c2e58bc8dde36f9b21bab7778614b38be65b74353e6a9c0b4c8cdfc",
+          "url": "https://github.com/estechfy/public/releases/download/fastplayer-v1.0.0-build.14/FFmpeg-compliance.zip"
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 176,
+          "sha256": "1c51225e63dff650ff149843f756a231f26740e32a52af4e5f55825ef5ae9e3f",
+          "url": "https://github.com/estechfy/public/releases/download/fastplayer-v1.0.0-build.14/SHA256SUMS"
+        }
+      ]
+    },
+    {
       "version": "v1.0.0-build.13",
       "tag": "fastplayer-v1.0.0-build.13",
       "name": "FastPlayer 1.0.0 build 13 – LGPL対応物",
